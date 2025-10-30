@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Real-time Conversation",
+  "description": "Engage in real-time voice conversations with the Gemini Live API, see live transcriptions, and experiment with Text-to-Speech functionality.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
